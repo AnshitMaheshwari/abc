@@ -1,0 +1,34 @@
+
+/* outer box styling */
+.outer{
+    background-color:coral; 
+    border-radius: 15 px;
+    height: 450px;
+    width: 400px;
+}
+
+/* text box styling */
+.textbox{
+    
+    width: 99.5%;
+    height: 100px;
+    padding: 0px;
+    margin: 0%;
+
+}
+
+/* button styling  for ever button */
+.number{
+    height: 80px;
+    width:90px;
+    margin: 2px;
+    
+    font-size: x-large;
+}
+ 
+/* button effects for each buttons */
+.number:hover{
+    border: 3px solid black;
+    
+}
+

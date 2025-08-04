@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+      <title>calculeter Document</title>
+        <link rel="stylesheet" href="calstyle.css">
+        
+
+
+</head>
+
+<body bgcolor="#215252">
+    <script src="calculate.js"></script>
+    <form >
+<center>
+    
+        <div class="outer" style="border-radius:15px;margin-top:20px;">
+     <input type="text" name="text" id="text" class="textbox"
+      style="border-top-left-radius: 15px;border-top-right-radius: 15px;font-size:xx-large;text-align: right;">   
+       
+      
+      <div class="input" style="margin-top: 6px;">    
+
+<!-- buttons for input the number in text box -->
+
+            <input type="button" name="button" id="one" class="number" value="1" onclick="getnumber('1');">
+            <input type="button" name="button" id="two" class="number" value="2" onclick="getnumber('2');">
+            <input type="button" name="button" id="three" class="number" value="3" onclick="getnumber('3');">
+
+<!-- operater -->
+            <input type="button" name="button" id="plus" class="number" value="+" onclick="oper('+');">
+
+
+            <input type="button" name="button" id="four" class="number" value="4" onclick="getnumber('4');">
+            <input type="button" name="button" id="five" class="number" value="5" onclick="getnumber('5');">
+            <input type="button" name="button" id="six" class="number" value="6" onclick="getnumber('6');">  
+            
+<!-- operter -->
+            <input type="button" name="button" id="minus" class="number" value="-" onclick="oper('-');">
+
+
+            <input type="button" name="button" id="seven" class="number" value="7" onclick="getnumber('7');">
+            <input type="button" name="button" id="eight" class="number" value="8" onclick="getnumber('8');">
+            <input type="button" name="button" id="nine" class="number" value="9" onclick="getnumber('9');">
+
+<!-- operter -->
+            <input type="button" name="button" id="multiply" class="number" value="X" onclick="oper('X');">
+
+
+            <input type="button" name="button" id="zero" class="number" value="0" onclick="getnumber('0');">  
+            <input type="button" name="button" id="CE" class="number" value="CE"  onclick="check();">
+
+<!-- operter -->
+            <input type="button" name="button" id="equal" class="number" value="=" onclick="calculate();">
+
+<!-- operter -->
+            <input type="button" name="button" id="devide" class="number" value="/" onclick="oper('/');">
+
+
+
+        </div>
+ </div>
+</center>
+    </form>
+</body>
+</html>
